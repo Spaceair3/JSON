@@ -1,0 +1,53 @@
+{
+    "library": {
+        "name": "JSON.hpp",
+        "version": 1,
+        "stable": true,
+        "deprecated": false,
+        "license": null
+    },
+    "numbers": {
+        "zero": 0,
+        "positive_int": 42,
+        "negative_int": -273,
+        "max_uint64": 18446744073709551615,
+        "min_int64": -9223372036854775808,
+        "pi": 3.141592653589793,
+        "negative_float": -0.000125,
+        "scientific_pos": 6.022e23,
+        "scientific_neg": 1.602E-19
+    },
+    "strings": {
+        "empty": "",
+        "standard": "Hello, C++20!",
+        "escaped_chars": "Quote: \"Backslash: \\ Slash: \/ Tab:\tNewline:\nEnd",
+        "unicode_hex": "Ordinal: \u00aA | Copyright: \u00A9 | Euro: \u20AC",
+        "key, with: delimiters & \"quotes\"": "Still parses cleanly!"
+    },
+    "arrays": {
+        "empty_array": [],
+        "mixed_types": [null, true, false, -1, 999, 2.71828, "text", [], {}],
+        "matrix": [
+            [1, 0, 0],
+            [0, 1, 0],
+            [0, 0, 1]
+        ]
+    },
+    "nested_objects": {
+        "empty_object": {},
+        "users": [
+            {
+                "id": 1001,
+                "username": "alice",
+                "roles": ["admin", "maintainer"],
+                "active": true
+            },
+            {
+                "id": 1002,
+                "username": "bob",
+                "roles": [],
+                "active": false
+            }
+        ]
+    }
+}
