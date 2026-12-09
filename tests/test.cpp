@@ -20,7 +20,7 @@
 #include <unordered_set>
 #include <vector>
 
-#include "JSON.hpp"
+#include "../JSON.hpp"
 
 using namespace JSON;
 using namespace std::string_literals;
